@@ -1,0 +1,4 @@
+"""
+Knowledge Vault MCP package.
+"""
+

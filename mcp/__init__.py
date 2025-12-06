@@ -1,0 +1,4 @@
+"""
+MCP namespace package.
+"""
+
